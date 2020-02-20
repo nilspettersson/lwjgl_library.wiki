@@ -22,3 +22,13 @@ public class example extends Game {
 	}
 }
 ```
+
+
+```java
+	@Override
+	public void setup() {
+               //this will change color of background.
+               setBackgroundColor(new Vector4f(1));
+	}
+```
+
