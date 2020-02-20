@@ -1,4 +1,6 @@
 # Window
+The window will be fullscreen as default. you can change the window in the setup function.
+
 ```java
 package testing;
 
@@ -10,18 +12,13 @@ public class example extends Game {
                 //in the main method you need to call constructor to build the window.
 		new example();
 	}
-
 	@Override
 	public void setup() {
-		// TODO Auto-generated method stub
-		
+               //the setup will only run 1 time
 	}
-
 	@Override
 	public void update() {
-		// TODO Auto-generated method stub
-		
+              update will run every frame. here you draw graphics.
 	}
-
 }
 ```
