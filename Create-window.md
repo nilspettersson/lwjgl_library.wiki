@@ -18,7 +18,7 @@ public class example extends Game {
 	}
 	@Override
 	public void update() {
-              update will run every frame. here you draw graphics.
+              //update will run every frame. here you draw graphics.
 	}
 }
 ```
